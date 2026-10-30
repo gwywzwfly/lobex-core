@@ -1,0 +1,18 @@
+#pragma once
+
+#include "lobex/agents/base_agent.hpp"
+#include "lobex/agents/trading/strategies/giveaway_agent.hpp"
+#include "lobex/agents/trading/strategies/heuristic_belief_learning_agent.hpp"
+#include "lobex/agents/trading/strategies/latency_arbitrage_agent.hpp"
+#include "lobex/agents/trading/strategies/market_maker_agent.hpp"
+#include "lobex/agents/trading/strategies/momentum_agent.hpp"
+#include "lobex/agents/sip/sip_agent.hpp"
+#include "lobex/agents/trading/strategies/noise_agent.hpp"
+#include "lobex/agents/trading/strategies/order_book_imbalance_agent.hpp"
+#include "lobex/agents/trading/strategies/spoofing_agent.hpp"
+#include "lobex/agents/trading/trading_agent.hpp"
+#include "lobex/agents/trading/strategies/value_agent.hpp"
+#include "lobex/agents/trading/wake_model.hpp"
+#include "lobex/agents/trading/strategies/zero_intelligence_agent.hpp"
+#include "lobex/agents/trading/strategies/zip_agent.hpp"
+#include "lobex/oracles.hpp"
